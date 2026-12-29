@@ -490,7 +490,7 @@
       if (f.rating) meta.appendChild(ratingNode(f));
       if (f.runtime) meta.appendChild(el("span", null, fmtRuntime(f.runtime)));
       formatBadges(f, meta);
-      if (f.times.some(function (t) { return t.senior; })) meta.appendChild(el("span", "seniorb", "SENIOR SCREEN"));
+      if (f.times.some(function (t) { return t.senior; })) meta.appendChild(el("span", "seniorb", "SENIOR SCREENING"));
       info.appendChild(meta);
       var dep = el("div", "dep"); info.appendChild(dep);
       var times = el("div", "times" + (f.times.length > 3 ? " many" : "")), chips = [];
