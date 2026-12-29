@@ -1,5 +1,6 @@
 {
   "theme": "red",
+  "seasonal": true,
   "logo": "lilac",
   "new_days": 2,
   "coming_up_days": 1,
