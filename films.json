@@ -1,32 +1,7 @@
 {
- "generated": "2026-12-29T19:24:00+00:00",
+ "generated": "2026-12-29T20:43:39+00:00",
  "source": "https://barnsley.parkwaycinemas.co.uk/whatson",
  "days": [
-  {
-   "date": "2026-12-29",
-   "films": [
-    {
-     "id": "112571",
-     "title": "Jumanji: Open World",
-     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
-     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
-     "rating": "12A",
-     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
-     "runtime": 120,
-     "times": [
-      {
-       "time": "19:45",
-       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34155",
-       "format": null
-      }
-     ],
-     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
-     "live": false,
-     "poster_local": "posters/112571.jpg",
-     "first_seen": "2000-01-01"
-    }
-   ]
-  },
   {
    "date": "2026-12-30",
    "films": [
@@ -48,6 +23,7 @@
      "description": "Reclusive crime novelist Patricia Highsmith is living out her final years in Switzerland when a young literary agent arrives with a mission: persuade her to write one last Tom Ripley novel. What begins as a professional visit develops into an increasingly dangerous battle of wits where fiction and reality begin to blur.",
      "live": false,
      "poster_local": "posters/115286.jpg",
+     "rating_local": "ratings/15sml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -73,6 +49,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -93,6 +70,7 @@
      "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
      "live": false,
      "poster_local": "posters/116511.jpg",
+     "rating_local": "ratings/15sml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -123,6 +101,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -143,6 +122,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -168,6 +148,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -193,6 +174,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -213,6 +195,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -243,6 +226,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -260,9 +244,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -288,6 +273,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -308,6 +294,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -338,6 +325,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -355,9 +343,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -383,6 +372,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -403,6 +393,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -433,6 +424,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -450,9 +442,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -478,6 +471,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -498,6 +492,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -523,6 +518,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -540,9 +536,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -563,6 +560,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -583,6 +581,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -608,6 +607,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -628,6 +628,7 @@
      "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
      "live": false,
      "poster_local": "posters/116511.jpg",
+     "rating_local": "ratings/15sml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -650,9 +651,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -673,6 +675,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -693,6 +696,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -718,6 +722,7 @@
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
      "live": false,
      "poster_local": "posters/105952.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -735,9 +740,10 @@
        "format": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "live": false,
      "poster_local": "posters/105951.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -758,6 +764,7 @@
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
      "live": false,
      "poster_local": "posters/112571.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     },
     {
@@ -778,6 +785,7 @@
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
      "live": false,
      "poster_local": "posters/112582.jpg",
+     "rating_local": "ratings/Usml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -803,6 +811,7 @@
      "description": "",
      "live": false,
      "poster_local": "posters/117670.jpg",
+     "rating_local": "ratings/18sml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -828,6 +837,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/117669.jpg",
+     "rating_local": "ratings/18sml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -853,6 +863,7 @@
      "description": "",
      "live": false,
      "poster_local": "posters/117671.jpg",
+     "rating_local": "ratings/12Asml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -878,6 +889,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/110368.jpg",
+     "rating_local": "ratings/tbcsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -903,6 +915,7 @@
      "description": "",
      "live": false,
      "poster_local": "posters/117672.jpg",
+     "rating_local": "ratings/15sml.png",
      "first_seen": "2000-01-01"
     }
    ]
@@ -928,6 +941,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/111785.jpg",
+     "rating_local": "ratings/LIVEsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -953,6 +967,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/110369.jpg",
+     "rating_local": "ratings/tbcsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -978,6 +993,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/110370.jpg",
+     "rating_local": "ratings/tbcsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -1003,6 +1019,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/110371.jpg",
+     "rating_local": "ratings/tbcsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -1028,6 +1045,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/110372.jpg",
+     "rating_local": "ratings/tbcsml.gif",
      "first_seen": "2000-01-01"
     }
    ]
@@ -1053,6 +1071,7 @@
      "description": "",
      "live": true,
      "poster_local": "posters/98636.jpg",
+     "rating_local": "ratings/18sml.png",
      "first_seen": "2000-01-01"
     }
    ]
