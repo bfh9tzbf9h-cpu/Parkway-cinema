@@ -1,1 +1,1061 @@
-{"generated": null, "days": []}
+{
+ "generated": "2026-12-29T19:24:00+00:00",
+ "source": "https://barnsley.parkwaycinemas.co.uk/whatson",
+ "days": [
+  {
+   "date": "2026-12-29",
+   "films": [
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "19:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34155",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "films": [
+    {
+     "id": "115286",
+     "title": "A Talent for Murder",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/115286",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/115286_0.jpg",
+     "rating": "15",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/15sml.png",
+     "runtime": 106,
+     "times": [
+      {
+       "time": "10:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34171",
+       "format": null
+      }
+     ],
+     "description": "Reclusive crime novelist Patricia Highsmith is living out her final years in Switzerland when a young literary agent arrives with a mission: persuade her to write one last Tom Ripley novel. What begins as a professional visit develops into an increasingly dangerous battle of wits where fiction and reality begin to blur.",
+     "live": false,
+     "poster_local": "posters/115286.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "16:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34119",
+       "format": null
+      },
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34123",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "116511",
+     "title": "BEHEMOTH!",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/116511",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/116511_0.jpg",
+     "rating": "15",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/15sml.png",
+     "runtime": 127,
+     "times": [
+      {
+       "time": "10:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34173",
+       "format": null
+      }
+     ],
+     "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+     "live": false,
+     "poster_local": "posters/116511.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34175",
+       "format": null
+      },
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34122",
+       "format": null
+      },
+      {
+       "time": "19:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34120",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34121",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "14:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34161",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "11:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34162",
+       "format": null
+      },
+      {
+       "time": "15:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34163",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "11:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34164",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "15:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34127",
+       "format": null
+      },
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34125",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34124",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34129",
+       "format": null
+      },
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34126",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34128",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "14:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34169",
+       "format": null
+      },
+      {
+       "time": "18:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34167",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "18:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34170",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "11:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34168",
+       "format": null
+      },
+      {
+       "time": "15:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34166",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34165",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "15:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34134",
+       "format": null
+      },
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34132",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34135",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34133",
+       "format": null
+      },
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34131",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34130",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34136",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34139",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34137",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "16:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34138",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34144",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "116511",
+     "title": "BEHEMOTH!",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/116511",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/116511_0.jpg",
+     "rating": "15",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/15sml.png",
+     "runtime": 127,
+     "times": [
+      {
+       "time": "10:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34178",
+       "format": null
+      }
+     ],
+     "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+     "live": false,
+     "poster_local": "posters/116511.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "10:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34180",
+       "format": null
+      },
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34147",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34143",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "16:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34142",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105952",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34150",
+       "format": null
+      }
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "live": false,
+     "poster_local": "posters/105952.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/105951",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34153",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/105951.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112571",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112571_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "16:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34149",
+       "format": null
+      }
+     ],
+     "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
+     "live": false,
+     "poster_local": "posters/112571.jpg",
+     "first_seen": "2000-01-01"
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/112582",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/Usml.png",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "16:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34148",
+       "format": null
+      }
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "live": false,
+     "poster_local": "posters/112582.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "films": [
+    {
+     "id": "117670",
+     "title": "WE WATCH FILMS: THE THING",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/117670",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/117670_0.jpg",
+     "rating": "18",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/18sml.png",
+     "runtime": 168,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34172",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/117670.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "films": [
+    {
+     "id": "117669",
+     "title": "Brown Bear Comedy",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/117669",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/117669_0.jpg",
+     "rating": "18",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/18sml.png",
+     "runtime": 100,
+     "times": [
+      {
+       "time": "20:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34046",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/117669.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "films": [
+    {
+     "id": "117671",
+     "title": "WE WATCH FILMS: THE NOTEBOOK",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/117671",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/117671_0.jpg",
+     "rating": "12A",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/12Asml.png",
+     "runtime": 179,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34176",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/117671.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "films": [
+    {
+     "id": "110368",
+     "title": "RBO 2026-27: The Royal Opera – Così Fan Tutte",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/110368",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/110368_0.jpg",
+     "rating": "",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/tbcsml.gif",
+     "runtime": 210,
+     "times": [
+      {
+       "time": "18:45",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33573",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/110368.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "films": [
+    {
+     "id": "117672",
+     "title": "WE WATCH FILMS - THELMA & LOUISE",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/117672",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/117672_0.jpg",
+     "rating": "15",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/15sml.png",
+     "runtime": 190,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34177",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": false,
+     "poster_local": "posters/117672.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "films": [
+    {
+     "id": "111785",
+     "title": "ELO AGAIN: THE ULTIMATE TRIBUTE TO JEFF LYNNE AND THE ELECTRIC LIGHT ORCHESTRA (2027)",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/111785",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/111785_0.jpg",
+     "rating": "LIVE",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/LIVEsml.gif",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "20:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33117",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/111785.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "films": [
+    {
+     "id": "110369",
+     "title": "RBO 2026-27: The Royal Ballet – Alice’s Adventures In Wonderland",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/110369",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/110369_0.jpg",
+     "rating": "12A AS LIVE",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/tbcsml.gif",
+     "runtime": 170,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33574",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/110369.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "films": [
+    {
+     "id": "110370",
+     "title": "RBO 2026-27: The Royal Ballet – Swan Lake",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/110370",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/110370_0.jpg",
+     "rating": "",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/tbcsml.gif",
+     "runtime": 205,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33575",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/110370.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-05",
+   "films": [
+    {
+     "id": "110371",
+     "title": "RBO 2026-27: The Royal Opera – Tosca",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/110371",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/110371_0.jpg",
+     "rating": "",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/tbcsml.gif",
+     "runtime": 195,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33576",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/110371.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-25",
+   "films": [
+    {
+     "id": "110372",
+     "title": "RBO 2026-27: The Royal Ballet – Romeo & Juliet",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/110372",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/110372_0.jpg",
+     "rating": "12A AS LIVE",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/tbcsml.gif",
+     "runtime": 170,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33577",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/110372.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-17",
+   "films": [
+    {
+     "id": "98636",
+     "title": "Roy Chubby Brown: Live On Stage 2027",
+     "url": "https://barnsley.parkwaycinemas.co.uk/event/98636",
+     "poster": "https://barnsley.parkwaycinemas.co.uk/customFilmImages/98636_0.jpg",
+     "rating": "18",
+     "rating_img": "https://barnsley.parkwaycinemas.co.uk/ratings/UK/18sml.png",
+     "runtime": 150,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33389",
+       "format": null
+      }
+     ],
+     "description": "",
+     "live": true,
+     "poster_local": "posters/98636.jpg",
+     "first_seen": "2000-01-01"
+    }
+   ]
+  }
+ ]
+}
