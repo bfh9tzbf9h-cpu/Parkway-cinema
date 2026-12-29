@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:43:39+00:00",
+ "generated": "2026-12-29T20:50:51+00:00",
  "source": "https://barnsley.parkwaycinemas.co.uk/whatson",
  "days": [
   {
@@ -17,7 +17,8 @@
       {
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34171",
-       "format": null
+       "format": null,
+       "senior": true
       }
      ],
      "description": "Reclusive crime novelist Patricia Highsmith is living out her final years in Switzerland when a young literary agent arrives with a mission: persuade her to write one last Tom Ripley novel. What begins as a professional visit develops into an increasingly dangerous battle of wits where fiction and reality begin to blur.",
@@ -38,12 +39,14 @@
       {
        "time": "16:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34119",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34123",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -64,7 +67,8 @@
       {
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34173",
-       "format": null
+       "format": null,
+       "senior": true
       }
      ],
      "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
@@ -85,17 +89,20 @@
       {
        "time": "13:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34175",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34122",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "19:45",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34120",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -116,7 +123,8 @@
       {
        "time": "13:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34121",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -142,7 +150,8 @@
       {
        "time": "14:45",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34161",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -163,12 +172,14 @@
       {
        "time": "11:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34162",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "15:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34163",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -189,7 +200,8 @@
       {
        "time": "11:45",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34164",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -215,12 +227,14 @@
       {
        "time": "15:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34127",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34125",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -241,7 +255,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34124",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -262,12 +277,14 @@
       {
        "time": "12:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34129",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34126",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -288,7 +305,8 @@
       {
        "time": "13:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34128",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -314,12 +332,14 @@
       {
        "time": "14:45",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34169",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "18:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34167",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -340,7 +360,8 @@
       {
        "time": "18:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34170",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -361,12 +382,14 @@
       {
        "time": "11:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34168",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "15:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34166",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -387,7 +410,8 @@
       {
        "time": "12:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34165",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -413,12 +437,14 @@
       {
        "time": "15:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34134",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34132",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -439,7 +465,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34135",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -460,12 +487,14 @@
       {
        "time": "12:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34133",
-       "format": null
+       "format": null,
+       "senior": false
       },
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34131",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -486,7 +515,8 @@
       {
        "time": "13:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34130",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -512,7 +542,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34136",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -533,7 +564,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34139",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -554,7 +586,8 @@
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34137",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -575,7 +608,8 @@
       {
        "time": "16:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34138",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -601,7 +635,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34144",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -622,7 +657,8 @@
       {
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34178",
-       "format": null
+       "format": null,
+       "senior": true
       }
      ],
      "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
@@ -643,12 +679,14 @@
       {
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34180",
-       "format": null
+       "format": null,
+       "senior": true
       },
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34147",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -669,7 +707,8 @@
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34143",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -690,7 +729,8 @@
       {
        "time": "16:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34142",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -716,7 +756,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34150",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
@@ -737,7 +778,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34153",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
@@ -758,7 +800,8 @@
       {
        "time": "16:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34149",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The hilarious final instalment of the globally beloved action-adventure trilogy! Our heroes have escaped the perilous jungles of Jumanji before, but this time, Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -779,7 +822,8 @@
       {
        "time": "16:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34148",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
@@ -805,7 +849,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34172",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -831,7 +876,8 @@
       {
        "time": "20:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34046",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -857,7 +903,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34176",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -883,7 +930,8 @@
       {
        "time": "18:45",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33573",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -909,7 +957,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34177",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -935,7 +984,8 @@
       {
        "time": "20:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33117",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -961,7 +1011,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33574",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -987,7 +1038,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33575",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -1013,7 +1065,8 @@
       {
        "time": "19:00",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33576",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -1039,7 +1092,8 @@
       {
        "time": "19:15",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33577",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
@@ -1065,7 +1119,8 @@
       {
        "time": "19:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=33389",
-       "format": null
+       "format": null,
+       "senior": false
       }
      ],
      "description": "",
