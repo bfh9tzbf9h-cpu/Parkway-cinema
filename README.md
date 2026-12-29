@@ -8,6 +8,7 @@ A schedule display for a TV. Listings update three times a day without anyone to
 3. Settings, Pages: deploy from the `main` branch.
 
 ## settings.json
+- `theme`: `ivory`, `letterboard`, `lilac` or `foyer`
 - `new_days`: how long the NEW badge stays
 - `linger_minutes`: how long "Starting now" pulses
 - `ad_minutes`, `no_advert_keywords`: advert time added to end times
