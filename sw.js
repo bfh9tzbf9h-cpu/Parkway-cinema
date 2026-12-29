@@ -37,7 +37,7 @@ self.addEventListener("fetch", function (e) {
   if (req.method !== "GET") return;
   var u = new URL(req.url);
   if (u.origin === location.origin) {
-    if (u.pathname.indexOf("/posters/") !== -1) { e.respondWith(cacheFirst(req)); return; }
+    if (/\/(posters|ratings)\//.test(u.pathname)) { e.respondWith(cacheFirst(req)); return; }
     if (/(films|settings)\.json$/.test(u.pathname) || /\/$|index\.html$/.test(u.pathname)) e.respondWith(networkFirst(req, 6000));
   } else if (/parkwaycinemas\.co\.uk$/.test(u.hostname) && /\.(png|jpg|jpeg|gif|webp)$/i.test(u.pathname)) {
     e.respondWith(cacheFirst(req));   // age rating logos and fallback posters

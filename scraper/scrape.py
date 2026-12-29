@@ -133,6 +133,29 @@ def download_posters(data, fetcher=None):
     print(f"Posters: {len(keep)} saved locally")
 
 
+def download_ratings(data, fetcher=None):
+    """Save the age rating logos so they show even without internet."""
+    fetcher = fetcher or fetch_bytes
+    os.makedirs("ratings", exist_ok=True)
+    for day in data["days"]:
+        for f in day["films"]:
+            url = f.get("rating_img")
+            if not url:
+                continue
+            name = re.sub(r"[^A-Za-z0-9_.-]", "", url.split("?")[0].rsplit("/", 1)[-1])
+            path = f"ratings/{name}"
+            if not os.path.exists(path):
+                try:
+                    blob = fetcher(url)
+                    if 100 < len(blob) < 500_000:
+                        with open(path, "wb") as fh:
+                            fh.write(blob)
+                except Exception as e:
+                    print(f"Rating logo not saved ({url}): {e}")
+            if os.path.exists(path):
+                f["rating_local"] = path
+
+
 TIME_SAMPLES = []  # debugging: showtimes without a booking link
 
 
@@ -574,6 +597,7 @@ def main():
                 print(f"Format marking skipped: {e}")
             try:
                 download_posters(data)
+                download_ratings(data)
             except Exception as e:
                 print(f"Poster download skipped: {e}")
             try:

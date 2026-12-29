@@ -7,6 +7,9 @@ A schedule display for a TV. Listings update three times a day without anyone to
 2. Actions, "Update listings", Run workflow.
 3. Settings, Pages: deploy from the `main` branch.
 
+## Control panel
+Open `admin.html` on the screen's web address to change the message, look, timings and scores.
+
 ## settings.json
 - `logo`: `purple` or `lilac`
 - `theme`: `red`, `ivory`, `letterboard`, `lilac` or `foyer`

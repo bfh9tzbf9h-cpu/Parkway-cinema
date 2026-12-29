@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Parkway screen control panel</title>
+<style>
+  body { margin:0; background:#7a0f1b; color:#fbeff0; font:16px/1.45 system-ui,sans-serif; }
+  main { max-width:620px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-family:Georgia,serif; font-size:24px; } h2 { font-size:17px; margin:0 0 6px; color:#dcc8ff; }
+  section { background:#4c060f; border-radius:12px; padding:16px; margin:14px 0; }
+  label { display:block; margin:12px 0 4px; }
+  input, select, textarea { width:100%; box-sizing:border-box; font:inherit; padding:10px; border-radius:8px; border:1px solid #a86a73; background:#fff; color:#222; }
+  input[type=range] { padding:0; background:none; border:0; accent-color:#dcc8ff; }
+  button { width:100%; font:inherit; font-weight:700; padding:14px; border:0; border-radius:10px; background:#dcc8ff; color:#3a0a4a; margin-top:12px; }
+  small { display:block; opacity:.8; margin-top:4px; } a { color:#dcc8ff; }
+  #status { min-height:1.4em; margin-top:10px; font-weight:700; }
+</style>
+</head>
+<body><main>
+<h1>Parkway screen control panel</h1>
+<section>
+  <h2>Sign in</h2>
+  <label for="token">GitHub access key</label>
+  <input id="token" type="password" autocomplete="off">
+  <small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Make a key</a>: choose "Only select repositories", pick Parkway-cinema, and set Contents to "Read and write". It is stored on this device only.</small>
+  <button id="load">Open settings</button>
+</section>
+<form id="form" hidden>
+  <section><h2>Bottom message bar</h2>
+    <label for="message">Your message</label><textarea id="message" rows="5"></textarea>
+    <label for="message_speed">Message speed</label><input id="message_speed" type="range" min="1" max="10">
+    <label for="coming_up_days">"Coming up" days (0 turns it off)</label><input id="coming_up_days" type="number" min="0" max="5">
+    <label for="coming_speed">"Coming up" speed</label><input id="coming_speed" type="range" min="1" max="10">
+  </section>
+  <section><h2>Look</h2>
+    <label for="theme">Colours</label><select id="theme"><option>red</option><option>foyer</option><option>ivory</option><option>letterboard</option><option>lilac</option></select>
+    <label for="logo">Logo</label><select id="logo"><option>lilac</option><option>purple</option></select>
+  </section>
+  <section><h2>Scores (optional)</h2><small>Type a score such as 87%. Leave blank to show none.</small><div id="scores"></div></section>
+  <section><h2>Timings</h2>
+    <label for="description_seconds">Seconds per description</label><input id="description_seconds" type="number" min="8" max="90">
+    <label for="linger_minutes">Minutes "Starting now" pulses</label><input id="linger_minutes" type="number" min="0" max="30">
+    <label for="ad_minutes">Minutes of adverts</label><input id="ad_minutes" type="number" min="0" max="60">
+    <label for="new_days">Days the NEW badge stays</label><input id="new_days" type="number" min="0" max="30">
+  </section>
+  <section><h2>Hide films</h2><label for="hidden_films">One title per line</label><textarea id="hidden_films" rows="3"></textarea></section>
+  <button type="submit">Save to screen</button>
+</form>
+<div id="status" role="status"></div>
+</main>
+<script>
+(function () {
+  var API = "https://api.github.com/repos/bfh9tzbf9h-cpu/Parkway-cinema/contents/settings.json";
+  var NUMS = ["message_speed", "coming_up_days", "coming_speed", "description_seconds", "linger_minutes", "ad_minutes", "new_days"];
+  var sha = "", current = {};
+  function $(id) { return document.getElementById(id); }
+  function say(t) { $("status").textContent = t; }
+  try { $("token").value = localStorage.getItem("pw_key") || ""; } catch (e) {}
+  function call(opts) {
+    opts = opts || {}; opts.cache = "no-store";
+    opts.headers = { Authorization: "Bearer " + $("token").value.trim(), Accept: "application/vnd.github+json" };
+    return fetch(API, opts).then(function (r) {
+      if (!r.ok) throw new Error(r.status === 401 ? "That key was not accepted." : r.status === 403 || r.status === 404 ? "That key cannot change this screen." : r.status === 409 ? "Settings changed elsewhere. Open them again." : "GitHub error " + r.status);
+      return r.json();
+    });
+  }
+  function fill(films) {
+    $("message").value = current.message || "";
+    NUMS.forEach(function (k) { if (current[k] !== undefined) $(k).value = current[k]; });
+    $("theme").value = current.theme || "red"; $("logo").value = current.logo || "lilac";
+    $("hidden_films").value = (current.hidden_films || []).join("\n");
+    var box = $("scores"), seen = {}; box.textContent = "";
+    Object.keys(current.scores || {}).concat(films).forEach(function (t) {
+      if (seen[t]) return; seen[t] = 1;
+      var l = document.createElement("label"), i = document.createElement("input");
+      l.textContent = t; i.value = (current.scores || {})[t] || ""; i.setAttribute("data-title", t); i.maxLength = 10;
+      l.appendChild(i); box.appendChild(l);
+    });
+  }
+  $("load").onclick = function () {
+    say("Opening...");
+    Promise.all([call(), fetch("films.json?v=" + Date.now()).then(function (r) { return r.json(); }).catch(function () { return { days: [] }; })]).then(function (a) {
+      sha = a[0].sha;
+      current = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(a[0].content.replace(/\s/g, "")), function (c) { return c.charCodeAt(0); })));
+      var films = []; a[1].days.slice(0, 7).forEach(function (d) { d.films.forEach(function (f) { if (films.indexOf(f.title) < 0) films.push(f.title); }); });
+      try { localStorage.setItem("pw_key", $("token").value.trim()); } catch (e) {}
+      fill(films); $("form").hidden = false; say("");
+    }).catch(function (e) { say(e.message); });
+  };
+  $("form").onsubmit = function (ev) {
+    ev.preventDefault(); say("Saving...");
+    current.message = $("message").value.trim();
+    NUMS.forEach(function (k) { if ($(k).value !== "") current[k] = +$(k).value; });
+    current.theme = $("theme").value; current.logo = $("logo").value;
+    current.hidden_films = $("hidden_films").value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean);
+    current.scores = {};
+    Array.prototype.forEach.call(document.querySelectorAll("#scores input"), function (i) { if (i.value.trim()) current.scores[i.getAttribute("data-title")] = i.value.trim(); });
+    var bytes = new TextEncoder().encode(JSON.stringify(current, null, 2) + "\n"), bin = "";
+    bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+    call({ method: "PUT", body: JSON.stringify({ message: "Update screen settings", content: btoa(bin), sha: sha }) })
+      .then(function (r) { sha = r.content.sha; say("Saved. The screen will change within about 15 minutes."); })
+      .catch(function (e) { say(e.message); });
+  };
+})();
+</script>
+</body></html>

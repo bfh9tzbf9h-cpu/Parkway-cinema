@@ -7,6 +7,8 @@ on:
     - cron: "17 10 * * *"
     - cron: "17 15 * * *"
   workflow_dispatch:
+  push:
+    paths: ["scraper/**"]
 
 permissions:
   contents: write
@@ -33,8 +35,8 @@ jobs:
         run: |
           git config user.name "listings-bot"
           git config user.email "listings-bot@users.noreply.github.com"
-          mkdir -p posters
-          git add -A -- films.json posters
+          mkdir -p posters ratings
+          git add -A -- films.json posters ratings
           git diff --cached --quiet || (git commit -m "Update listings" && git pull --rebase && git push)
 
       # One small commit a month, even if reading the website is failing, so the repository never looks abandoned.
