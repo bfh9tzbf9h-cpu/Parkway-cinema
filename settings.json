@@ -1,6 +1,5 @@
 {
   "theme": "red",
-  "bulbs": true,
   "logo": "lilac",
   "new_days": 2,
   "coming_up_days": 1,
@@ -21,6 +20,5 @@
   "hidden_films": [],
   "message": "HELLO, BARNSLEY! 👋 We’re proud to be your very own independent cinema, making Parkway a special place for film, live shows, theatre and so much more – visit our website or speak to a member of our team to discover what’s coming up!",
   "message_speed": 7,
-  "coming_speed": 3,
-  "scores": {}
+  "coming_speed": 3
 }

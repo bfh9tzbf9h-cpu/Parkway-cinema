@@ -34,10 +34,8 @@
   </section>
   <section><h2>Look</h2>
     <label for="theme">Colours</label><select id="theme"><option>red</option><option>foyer</option><option>ivory</option><option>letterboard</option><option>lilac</option></select>
-    <label><input id="bulbs" type="checkbox" style="width:auto"> Bulbs around the edge</label>
     <label for="logo">Logo</label><select id="logo"><option>lilac</option><option>purple</option></select>
   </section>
-  <section><h2>Scores (optional)</h2><small>Type a score such as 87%. Leave blank to show none.</small><div id="scores"></div></section>
   <section><h2>Timings</h2>
     <label for="description_seconds">Seconds per description</label><input id="description_seconds" type="number" min="8" max="90">
     <label for="linger_minutes">Minutes "Starting now" pulses</label><input id="linger_minutes" type="number" min="0" max="30">
@@ -65,39 +63,27 @@
       return r.json();
     });
   }
-  function fill(films) {
+  function fill() {
     $("message").value = current.message || "";
     NUMS.forEach(function (k) { if (current[k] !== undefined) $(k).value = current[k]; });
     $("theme").value = current.theme || "red"; $("logo").value = current.logo || "lilac";
-    $("bulbs").checked = current.bulbs !== false;
     $("hidden_films").value = (current.hidden_films || []).join("\n");
-    var box = $("scores"), seen = {}; box.textContent = "";
-    Object.keys(current.scores || {}).concat(films).forEach(function (t) {
-      if (seen[t]) return; seen[t] = 1;
-      var l = document.createElement("label"), i = document.createElement("input");
-      l.textContent = t; i.value = (current.scores || {})[t] || ""; i.setAttribute("data-title", t); i.maxLength = 10;
-      l.appendChild(i); box.appendChild(l);
-    });
   }
   $("load").onclick = function () {
     say("Opening...");
-    Promise.all([call(), fetch("films.json?v=" + Date.now()).then(function (r) { return r.json(); }).catch(function () { return { days: [] }; })]).then(function (a) {
-      sha = a[0].sha;
-      current = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(a[0].content.replace(/\s/g, "")), function (c) { return c.charCodeAt(0); })));
-      var films = []; a[1].days.slice(0, 7).forEach(function (d) { d.films.forEach(function (f) { if (films.indexOf(f.title) < 0) films.push(f.title); }); });
+    call().then(function (a) {
+      sha = a.sha;
+      current = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(a.content.replace(/\s/g, "")), function (c) { return c.charCodeAt(0); })));
       try { localStorage.setItem("pw_key", $("token").value.trim()); } catch (e) {}
-      fill(films); $("form").hidden = false; say("");
+      fill(); $("form").hidden = false; say("");
     }).catch(function (e) { say(e.message); });
   };
   $("form").onsubmit = function (ev) {
     ev.preventDefault(); say("Saving...");
     current.message = $("message").value.trim();
     NUMS.forEach(function (k) { if ($(k).value !== "") current[k] = +$(k).value; });
-    current.bulbs = $("bulbs").checked;
     current.theme = $("theme").value; current.logo = $("logo").value;
     current.hidden_films = $("hidden_films").value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean);
-    current.scores = {};
-    Array.prototype.forEach.call(document.querySelectorAll("#scores input"), function (i) { if (i.value.trim()) current.scores[i.getAttribute("data-title")] = i.value.trim(); });
     var bytes = new TextEncoder().encode(JSON.stringify(current, null, 2) + "\n"), bin = "";
     bytes.forEach(function (b) { bin += String.fromCharCode(b); });
     call({ method: "PUT", body: JSON.stringify({ message: "Update screen settings", content: btoa(bin), sha: sha }) })

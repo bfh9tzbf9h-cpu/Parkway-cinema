@@ -8,7 +8,7 @@ A schedule display for a TV. Listings update three times a day without anyone to
 3. Settings, Pages: deploy from the `main` branch.
 
 ## Control panel
-Open `admin.html` on the screen's web address to change the message, look, timings and scores.
+Open `admin.html` on the screen's web address to change the message, look, and timings.
 
 ## settings.json
 - `logo`: `purple` or `lilac`
