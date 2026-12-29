@@ -34,6 +34,7 @@
   </section>
   <section><h2>Look</h2>
     <label for="theme">Colours</label><select id="theme"><option>red</option><option>foyer</option><option>ivory</option><option>letterboard</option><option>lilac</option></select>
+    <label><input id="bulbs" type="checkbox" style="width:auto"> Bulbs around the edge</label>
     <label for="logo">Logo</label><select id="logo"><option>lilac</option><option>purple</option></select>
   </section>
   <section><h2>Scores (optional)</h2><small>Type a score such as 87%. Leave blank to show none.</small><div id="scores"></div></section>
@@ -68,6 +69,7 @@
     $("message").value = current.message || "";
     NUMS.forEach(function (k) { if (current[k] !== undefined) $(k).value = current[k]; });
     $("theme").value = current.theme || "red"; $("logo").value = current.logo || "lilac";
+    $("bulbs").checked = current.bulbs !== false;
     $("hidden_films").value = (current.hidden_films || []).join("\n");
     var box = $("scores"), seen = {}; box.textContent = "";
     Object.keys(current.scores || {}).concat(films).forEach(function (t) {
@@ -91,6 +93,7 @@
     ev.preventDefault(); say("Saving...");
     current.message = $("message").value.trim();
     NUMS.forEach(function (k) { if ($(k).value !== "") current[k] = +$(k).value; });
+    current.bulbs = $("bulbs").checked;
     current.theme = $("theme").value; current.logo = $("logo").value;
     current.hidden_films = $("hidden_films").value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean);
     current.scores = {};

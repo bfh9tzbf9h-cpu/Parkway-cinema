@@ -482,6 +482,7 @@ def enrich(data, prev):
 PERF_RE = re.compile(r"perfcode=(\d+)", re.I)
 FORMAT_PAGES = {"35mm": "/whatson/35mm", "70mm": "/whatson/70mm"}
 LIVE_PAGES = ["/whatson/live-on-stage", "/whatson/event-cinema"]
+SENIOR_PAGE = "/whatson/senior-screen"
 
 
 def perf(url):
@@ -493,12 +494,14 @@ def mark_special(data, prev, fetcher=None):
     """Tag 35mm / 70mm showings and live events using the site's own category pages.
     A showing is matched by its booking code, so only the exact showing is tagged."""
     fetcher = fetcher or fetch
-    old_fmt, old_live = {}, set()
+    old_fmt, old_live, old_senior = {}, set(), set()
     for d in (prev or {}).get("days", []):
         for f in d.get("films", []):
             if f.get("live"):
                 old_live.add(f["id"])
             for t in f.get("times", []):
+                if t.get("senior"):
+                    old_senior.add(perf(t.get("url")))
                 if t.get("format") and perf(t.get("url")):
                     old_fmt[perf(t["url"])] = t["format"]
 
@@ -522,12 +525,16 @@ def mark_special(data, prev, fetcher=None):
         found = codes(path)
         failed = failed or found is None
         live |= found or set()
+    senior = codes(SENIOR_PAGE)
+    if senior is None:
+        senior = old_senior
     for d in data["days"]:
         for f in d["films"]:
             f["live"] = any(perf(t["url"]) in live for t in f["times"]) or (failed and f["id"] in old_live)
             for t in f["times"]:
                 t["format"] = fmt.get(perf(t["url"]))
-    print(f"Film-print showings found: {len(fmt)}; live showings found: {len(live)}")
+                t["senior"] = perf(t["url"]) in senior
+    print(f"Film-print showings found: {len(fmt)}; live showings found: {len(live)}; senior showings found: {len(senior)}")
 
 
 def diagnose(html):
