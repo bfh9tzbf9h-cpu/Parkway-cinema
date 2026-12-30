@@ -124,8 +124,8 @@
   .sti { font-size:calc(3.7 * var(--vh)); -webkit-line-clamp:3; }
   .qr { display:flex; align-items:center; gap:calc(.7 * var(--vw)); margin-top:calc(.4 * var(--vh)); font-size:calc(1.9 * var(--vh)); line-height:1.25; color:var(--muted); }
   .qr svg { flex:none; width:calc(10.5 * var(--vh)); height:calc(10.5 * var(--vh)); background:#efe6ff; fill:#2a0209; border-radius:calc(.6 * var(--vh)); }
-  .card.next { border-color:var(--accent); animation:nextpulse 2.4s ease-in-out infinite; }
-  @keyframes nextpulse { 0%,100% { box-shadow:0 0 0 .12vh var(--accent), 0 0 .6vh var(--accent) } 50% { box-shadow:0 0 0 .3vh var(--accent), 0 0 2.6vh var(--accent) } }
+  .card.next { animation:nextpulse 3.6s ease-in-out infinite; }
+  @keyframes nextpulse { 0%,100% { border-color:var(--line); box-shadow:0 0 .2vh transparent } 50% { border-color:var(--accent); box-shadow:0 0 1vh rgba(216,195,255,.45) } }
   /* very light film grain over the background */
   .grain { position:absolute; top:-10%; left:-10%; width:120%; height:120%; opacity:.09; animation:grain .9s steps(1) infinite; will-change:transform;
     background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"); }
