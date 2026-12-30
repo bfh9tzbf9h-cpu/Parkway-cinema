@@ -19,6 +19,8 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import qr
+
 URL = "https://barnsley.parkwaycinemas.co.uk/whatson"
 BASE = "https://barnsley.parkwaycinemas.co.uk"
 OUT = "films.json"
@@ -452,22 +454,35 @@ def extract_description(html):
     return clip(desc, 650)
 
 
+TRAILER_RE = re.compile(r"""event_trailer-link["']\s*>\s*<a[^>]*?showTrailer\(\s*['"]\s*([A-Za-z0-9_-]{11})\s*['"]""")
+
+
+def extract_trailer(html):
+    """YouTube id from the film's own "Watch trailer" button."""
+    m = TRAILER_RE.search(html)
+    return m.group(1) if m else ""
+
+
 def enrich(data, prev):
-    """Add a 'description' to each film (best effort)."""
+    """Add a 'description' and trailer QR code to each film (best effort)."""
     start = time.time()
     prev_desc = {f["id"]: f["description"] for d in (prev or {}).get("days", [])
                  for f in d.get("films", []) if f.get("description")}
+    prev_trail = {f["id"]: f["trailer"] for d in (prev or {}).get("days", [])
+                  for f in d.get("films", []) if f.get("trailer")}
     films = {}
     for d in data["days"][:DETAIL_DAYS]:
         for f in d["films"]:
             films.setdefault(f["id"], f["url"])
-    desc = {}
+    desc, trail = {}, {}
     for fid, url in films.items():
         if time.time() - start > BUDGET:
             print("Time budget reached; skipping remaining descriptions")
             break
         try:
-            text = extract_description(fetch(url, 20))
+            page = fetch(url, 20)
+            trail[fid] = extract_trailer(page)
+            text = extract_description(page)
             if text:
                 desc[fid] = text
         except Exception as e:
@@ -477,6 +492,12 @@ def enrich(data, prev):
     for d in data["days"]:
         for f in d["films"]:
             f["description"] = desc.get(f["id"]) or prev_desc.get(f["id"], "")
+            # a page we read with no trailer button means there is no trailer now
+            vid = trail[f["id"]] if f["id"] in trail else prev_trail.get(f["id"], "")
+            if vid:
+                f["trailer"] = vid
+                f["qr"] = qr.svg_path("https://youtu.be/" + vid)
+    print(f"Trailers found: {sum(1 for v in trail.values() if v)}/{len(films)}")
 
 
 PERF_RE = re.compile(r"perfcode=(\d+)", re.I)
@@ -579,13 +600,6 @@ def mark_new(data, prev, today):
 
 
 def main():
-    try:  # TEMPORARY: see how film pages carry their trailer
-        for fid in ("115286",):
-            h = fetch(BASE + "/event/" + fid)
-            for m in list(re.finditer(r"trailer|youtu|vimeo", h, re.I))[:25]:
-                print("DBG", re.sub(r"\s+", " ", h[max(0, m.start() - 150): m.end() + 200]))
-    except Exception as e:
-        print("DBG failed", e)
     html = None
     try:
         if "--file" in sys.argv:
