@@ -714,6 +714,20 @@
       });
   }
 
+  // ---------- ask the browser to keep the screen on
+  var wake = null, waking = false;
+  function stayAwake() {
+    if (!navigator.wakeLock || wake || waking || document.visibilityState !== "visible") return;
+    waking = true;
+    navigator.wakeLock.request("screen").then(function (lock) {
+      wake = lock; waking = false;
+      lock.addEventListener("release", function () { wake = null; });
+    }).catch(function () { waking = false; });   // refused: try again shortly
+  }
+  stayAwake();
+  setInterval(stayAwake, 30000);
+  ["visibilitychange", "fullscreenchange", "click", "keydown"].forEach(function (e) { document.addEventListener(e, stayAwake); });
+
   // ---------- local weather (Barnsley) from open-meteo.com (no key needed)
   var WX = {
     sun:    '<circle cx="24" cy="24" r="8"/><path d="M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M11.3 36.7l3.5-3.5M33.2 14.8l3.5-3.5"/>',
