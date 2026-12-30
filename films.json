@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:01:56+00:00",
+ "generated": "2026-12-30T10:21:27+00:00",
  "source": "https://barnsley.parkwaycinemas.co.uk/whatson",
  "days": [
   {
@@ -18,7 +18,7 @@
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34171",
        "format": null,
-       "senior": true
+       "senior": false
       }
      ],
      "description": "Reclusive crime novelist Patricia Highsmith is living out her final years in Switzerland when a young literary agent arrives with a mission: persuade her to write one last Tom Ripley novel. What begins as a professional visit develops into an increasingly dangerous battle of wits where fiction and reality begin to blur.",
@@ -68,7 +68,7 @@
        "time": "10:30",
        "url": "https://barnsleyparkway.admit-one.eu/tickets/?perfCode=34173",
        "format": null,
-       "senior": true
+       "senior": false
       }
      ],
      "description": "Pedro Pascal stars as gifted cellist, Alex Serian, who returns home to Los Angeles after twenty years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
