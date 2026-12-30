@@ -579,6 +579,13 @@ def mark_new(data, prev, today):
 
 
 def main():
+    try:  # TEMPORARY: see how film pages carry their trailer
+        for fid in ("115286",):
+            h = fetch(BASE + "/event/" + fid)
+            for m in list(re.finditer(r"trailer|youtu|vimeo", h, re.I))[:25]:
+                print("DBG", re.sub(r"\s+", " ", h[max(0, m.start() - 150): m.end() + 200]))
+    except Exception as e:
+        print("DBG failed", e)
     html = None
     try:
         if "--file" in sys.argv:
