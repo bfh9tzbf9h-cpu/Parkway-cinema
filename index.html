@@ -142,8 +142,11 @@
 
   footer { flex:none; height:calc(8 * var(--vh)); display:flex; flex-direction:column; padding:calc(.4 * var(--vh)) calc(2.2 * var(--vw)); background:var(--bar); color:var(--barink); }
   #ticker { flex:1; overflow:hidden; display:flex; align-items:center; }
-  #tk { display:inline-block; white-space:nowrap; padding-left:100%; font-family:Georgia,serif; font-size:calc(3.6 * var(--vh)); will-change:transform; animation:marquee 40s linear; }
-  @keyframes marquee { from { transform:translateX(0) } to { transform:translateX(-100%) } }
+  #tk { display:flex; flex:none; align-items:center; white-space:nowrap; font-family:Georgia,serif; font-size:calc(3.6 * var(--vh)); will-change:transform; }
+  #tk span { flex:none; }
+  #tk svg { flex:none; height:calc(2.5 * var(--vh)); width:auto; margin:0 calc(1.8 * var(--vw)); }
+  #tk rect { fill:var(--accent); }
+  #tk text { fill:#4a0814; font:700 34px Arial,Helvetica,sans-serif; text-anchor:middle; }
   #foot { flex:none; font-size:calc(1.3 * var(--vh)); opacity:.75; text-align:right; }
   #foot.stale, #foot.offline { opacity:1; font-weight:700; }
 </style>
@@ -614,27 +617,49 @@
     }
     return out.join("   \u2022   ");
   }
-  var tickItems = [], tickAt = 0, tickSig = "";
+  var tickItems = [], tickSig = "";
   function refreshTicker(now) {
     var items = [];
     if (settings.message) items.push({ text: settings.message, speed: settings.messageSpeed });
     var cu = comingUp(now); if (cu) items.push({ text: cu, speed: settings.comingSpeed });
     var sig = JSON.stringify(items);
     if (sig === tickSig) return;
-    tickSig = sig; tickItems = items; tickAt = 0; playTicker();
+    tickSig = sig; tickItems = items; startTicker();
   }
-  function playTicker() {
-    var tk = document.getElementById("tk"), item = tickItems[tickAt];
-    tk.style.animation = "none";
-    tk.textContent = item ? item.text : "";
-    if (!item) return;
-    var dist = tk.scrollWidth, perSec = BOXW * (0.02 + item.speed * 0.012);
-    void tk.offsetWidth;
-    tk.style.animation = "marquee " + (dist / perSec).toFixed(1) + "s linear";
+  // One continuous line: message, small Parkway sign, next message, and so on.
+  var tickX = 0, tickAt = 0, tickLast = 0;
+  var SIGN = '<svg viewBox="0 0 422 54" aria-hidden="true">' + "PARKWAY".split("").map(function (c, i) {
+    return '<g transform="translate(' + i * 62 + ' 0)"><rect width="50" height="54" rx="4"/><text x="25" y="39">' + c + '</text></g>';
+  }).join("") + '</svg>';
+  function startTicker() {
+    var tk = document.getElementById("tk");
+    tk.textContent = ""; tickAt = 0;
+    tickX = document.getElementById("ticker").clientWidth;
+    tk.style.transform = "translateX(" + tickX + "px)";
   }
-  document.getElementById("tk").addEventListener("animationend", function () {
-    tickAt = (tickAt + 1) % (tickItems.length || 1); playTicker();
-  });
+  function moveTicker(t) {
+    requestAnimationFrame(moveTicker);
+    var dt = Math.min((t - tickLast) / 1000, 0.1); tickLast = t;
+    if (!tickItems.length || !(dt > 0)) return;
+    var tk = document.getElementById("tk"), box = document.getElementById("ticker").clientWidth;
+    while (tickX + tk.offsetWidth < box * 1.5) {
+      var item = tickItems[tickAt++ % tickItems.length];
+      var span = el("span", "", item.text); span.speed = item.speed;
+      tk.appendChild(span); tk.insertAdjacentHTML("beforeend", SIGN);
+    }
+    // the speed follows whichever message is in the middle of the screen
+    var mid = box / 2 - tickX, speed = tickItems[0].speed;
+    for (var n = tk.firstChild; n && n.offsetLeft - tk.offsetLeft <= mid; n = n.nextSibling) if (n.speed) speed = n.speed;
+    tickX -= box * (0.02 + speed * 0.012) * dt;
+    // drop a message and its sign once both have left the screen
+    var first = tk.firstChild, sign = first && first.nextSibling, after = sign && sign.nextSibling;
+    if (after) {
+      var gone = after.offsetLeft - first.offsetLeft;
+      if (tickX + gone < 0) { tickX += gone; tk.removeChild(first); tk.removeChild(sign); }
+    }
+    tk.style.transform = "translateX(" + tickX + "px)";
+  }
+  requestAnimationFrame(moveTicker);
   var setDelay = 20000;
   function loadSettings() {
     getJSON("settings.json?v=" + Date.now(), 15000)
